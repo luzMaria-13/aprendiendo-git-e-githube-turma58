@@ -3,7 +3,6 @@
 
 ## mudando o lauyout do README
 
-alunos
-marta
-joel
-camila
+eu gosto de programacao
+gosto de codigos
+e um mundo diferente
