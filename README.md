@@ -1,2 +1,9 @@
 # aprendiendo-git-e-githube-turma58
-testando crear archivo
+
+
+## mudando o lauyout do README
+
+alunos
+marta
+joel
+camila
